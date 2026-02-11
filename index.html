@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechFit Club</title>
+
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Pacifico&family=Rowdies:wght@300;400;700&family=Satisfy&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family: 'Oswald', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#000;
+color:#fff;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h1{
+font-family:cursive;
+font-style:italic;
+}
+
+nav .links{
+display:flex;
+gap:25px;
+}
+
+nav .links a{
+text-decoration:none;
+color:#fff;
+font-weight:600;
+transition:.3s;
+}
+
+nav .links a:hover{
+color:#DC143B;
+}
+
+/* ================= HERO ================= */
+
+header{
+min-height:90vh;
+background:url(https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1887&auto=format&fit=crop) center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#fff;
+padding:20px;
+}
+
+header h1{
+font-size:3rem;
+max-width:700px;
+}
+
+header h1 span{
+color:#DC143B;
+}
+
+header button{
+margin-top:30px;
+padding:15px 40px;
+border:none;
+border-radius:30px;
+background:#DC143B;
+color:#fff;
+cursor:pointer;
+transition:.3s;
+}
+
+header button:hover{
+background:#a80f2b;
+}
+
+/* ================= SECTION COMMON ================= */
+
+section{
+padding:80px 8%;
+}
+
+.flex{
+display:flex;
+align-items:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.flex img{
+width:100%;
+max-width:500px;
+border-radius:20px;
+}
+
+.flex .text{
+flex:1;
+min-width:280px;
+}
+
+.flex .text p{
+margin-top:20px;
+line-height:1.8;
+}
+
+.btn-outline{
+margin-top:20px;
+padding:12px 30px;
+background:transparent;
+border:2px solid #DC143B;
+color:#DC143B;
+border-radius:25px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn-outline:hover{
+background:#DC143B;
+color:#fff;
+}
+
+/* ================= AUTHOR ================= */
+
+.author{
+background:linear-gradient(135deg,#382224,#6D3F26);
+color:#fff;
+text-align:center;
+}
+
+.author h2{
+max-width:800px;
+margin:auto;
+font-size:2rem;
+}
+
+/* ================= SCHEDULE ================= */
+
+.schedule{
+background:#f5f5f5;
+}
+
+.schedule-container{
+display:flex;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.schedule-text{
+flex:1;
+min-width:280px;
+}
+
+.schedule-form{
+flex:1;
+min-width:280px;
+}
+
+.schedule-form form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.schedule-form input{
+padding:12px;
+border-radius:30px;
+border:1px solid #ccc;
+text-align:center;
+}
+
+.schedule-form button{
+padding:12px;
+border:none;
+border-radius:30px;
+background:#DC143B;
+color:#fff;
+cursor:pointer;
+}
+
+.schedule-form button:hover{
+background:#a80f2b;
+}
+
+/* ================= JOIN ================= */
+
+.join{
+background:url(https://images.pexels.com/photos/260447/pexels-photo-260447.jpeg) center/cover;
+color:#fff;
+text-align:center;
+position:relative;
+}
+
+.join::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.7);
+}
+
+.join-content{
+position:relative;
+z-index:2;
+}
+
+.join button{
+margin-top:20px;
+padding:12px 30px;
+border:2px solid #DC143B;
+background:transparent;
+color:#fff;
+border-radius:25px;
+cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+background:#111;
+color:#fff;
+padding:40px 8%;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:30px;
+}
+
+footer .social a{
+color:#fff;
+margin-right:15px;
+font-size:1.3rem;
+transition:.3s;
+}
+
+footer .social a:hover{
+color:#DC143B;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+header h1{
+font-size:2rem;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav .links{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+footer{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>TECHFIT CLUB</h1>
+<div class="links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Schedule</a>
+<a href="#">Contact</a>
+</div>
+</nav>
+
+<header>
+<h1><span>"</span>Turning Dreams Into Reality<span>"</span></h1>
+<button>Become a Member</button>
+</header>
+
+<section class="author">
+<h2>We're passionate about fitness, dedicated to growth, and always striving for success!</h2>
+</section>
+
+<section>
+<div class="flex">
+<img src="https://images.pexels.com/photos/13756380/pexels-photo-13756380.jpeg" alt="">
+<div class="text">
+<h2>About Our Gym</h2>
+<p>Our gym is a vibrant and energizing place where we foster not just fitness but also friendship and motivation.</p>
+<button class="btn-outline">Know More</button>
+</div>
+</div>
+</section>
+
+<section>
+<div class="flex">
+<div class="text">
+<h2>Why Choose Us?</h2>
+<p>We provide a supportive and encouraging environment where everyone can succeed in their fitness journey.</p>
+<button class="btn-outline">Know More</button>
+</div>
+<img src="https://images.pexels.com/photos/4662348/pexels-photo-4662348.jpeg">
+</div>
+</section>
+
+<section class="schedule">
+<div class="schedule-container">
+<div class="schedule-text">
+<h2>Schedule a Visit</h2>
+<p>Fill the form and we will contact you to arrange a convenient time for your visit.</p>
+</div>
+
+<div class="schedule-form">
+<form>
+<input type="text" placeholder="First Name">
+<input type="text" placeholder="Last Name">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Password">
+<input type="text" placeholder="Address">
+<button type="submit">Submit</button>
+</form>
+</div>
+</div>
+</section>
+
+<section class="join">
+<div class="join-content">
+<h2>Try, Work Hard, Stay Consistent & Make Fitness Your Lifestyle!</h2>
+<button>Join Us Now</button>
+</div>
+</section>
+
+<footer>
+<div>
+<h3>TechFit Club</h3>
+<p>© 2026 All Rights Reserved</p>
+</div>
+
+<div class="social">
+<a href="#"><i class="ri-facebook-fill"></i></a>
+<a href="#"><i class="ri-instagram-line"></i></a>
+<a href="#"><i class="ri-whatsapp-line"></i></a>
+<a href="#"><i class="ri-linkedin-line"></i></a>
+<a href="#"><i class="ri-github-line"></i></a>
+</div>
+</footer>
+
+</body>
+</html>
